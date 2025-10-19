@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: JumpBar
+## Notes: Displays a bar that resets every time the player jumps.
+## Author: Erik & Copilot
+## Version: 1.0
+## SavedVariables: JumpBarDB
+
+JumpBar.lua
